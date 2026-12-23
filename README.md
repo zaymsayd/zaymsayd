@@ -1,30 +1,45 @@
-# Sayed Zaeem - Flutter Enthusiast
+# Sayed Zaeem | Senior Mobile Engineer
 
-<p align="left">
-  <img width="1000" alt="Profile Image" src="assets/display_pic.jpg" />
-</p>
+<p align="left">   <img width="1000" alt="Profile Image" src="assets/display_pic.jpg" /> </p>
 
 ## About Me
 
-Hello and welcome! 👋 I'm **Sayed**, a passionate Flutter developer with **6 years of experience** in developing and maintaining mobile applications. I have expertise in **Dart**, **Flutter**, and state management libraries like **Provider, BLoC, and GetX**. My experience spans **e-commerce**, **event apps**, **BLE-based location apps**, **educational platforms**, and **laundry services**.
+Hello and welcome! 👋 I'm **Sayed Zaeem**, a **Senior Mobile Engineer** with **7+ years of experience** in software and mobile application development.
 
-I've successfully led a team of **3 mobile developers** and integrated **AWS and Google Cloud services** in various projects. I also have experience with **WebSockets, Firebase, Google Maps, and payment gateways**. I'm currently looking for exciting opportunities where I can contribute and grow.
+My expertise spans **Android (Kotlin & Java), iOS (Swift), Flutter (Dart), and React Native**, with additional experience in React.js. I've worked on a variety of products across **e-commerce, fintech-related integrations, event management, BLE-based location applications, real-time communication, and AI-powered mobile experiences**.
 
-Feel free to explore my projects below and connect if you're interested in collaborating! 🚀
+Beyond development, I've taken technical ownership of projects, contributed to architecture and implementation decisions, and successfully led a team of **3 mobile developers**. I enjoy solving complex engineering problems, building maintainable applications, integrating third-party services, and collaborating with teams to deliver reliable products.
+
+My experience includes working with **REST APIs, WebSockets, Firebase, Google Maps, BLE SDKs, Agora, cloud services, and payment gateway integrations**.
+
+I'm always interested in exploring new technologies, contributing to meaningful products, and connecting with engineering teams across the **UAE and GCC**.
 
 ---
 
 # Featured Projects
 
-## WashnFold - Online Laundry App (📱 Android & iOS)
+## LocalMind AI — Private, Offline AI Assistant (📱 Android)
 
-<p align="left">
-  <img width="1000" alt="WashnFold" src="assets/wash_n_fold.png" />
-</p>
-
-WashnFold is an online laundry service app, enabling users to schedule pickups and track orders seamlessly.
+An open-source native Android project focused on bringing private, on-device AI capabilities directly to mobile devices. The project explores AI chat, document intelligence, local model execution, and offline-first experiences.
 
 ### Tech Stack:
+
+- Kotlin
+- Android SDK
+- Jetpack Compose
+- On-device AI / Local LLMs
+- Local document processing
+
+---
+
+## WashnFold — Online Laundry App (📱 Android & iOS)
+
+<p align="left">   <img width="1000" alt="WashnFold" src="assets/wash_n_fold.png" /> </p>
+
+WashnFold is an online laundry service application that enables users to schedule pickups and track their orders seamlessly.
+
+### Tech Stack:
+
 - Flutter 🥋
 - Dart 💻
 - WebSockets ⚡
@@ -32,115 +47,118 @@ WashnFold is an online laundry service app, enabling users to schedule pickups a
 - Google Maps 📍
 - Push Notifications 📲
 
-[**Download on Google Play**](https://play.google.com/store/apps/details?id=com.rbnsoft.washnfold) | [**Download on App Store**](https://apps.apple.com/qa/app/washnfold-online-laundry/id1548683957)
-
 ---
 
-## DSense - BLE-based Location App (📱 Android & iOS)
+## dSense — BLE-Based Location App (📱 Android & iOS)
 
-<p align="left">
-  <img width="1000" alt="DSense" src="assets/dSense.webp" />
-</p>
+<p align="left">   <img width="1000" alt="dSense" src="assets/dSense.webp" /> </p>
 
-DSense is an advanced location-based app leveraging **BLE technology** for precise indoor positioning.
+dSense is a location-based mobile application leveraging **Bluetooth Low Energy (BLE)** technology for indoor positioning and location-related services.
 
 ### Tech Stack:
+
 - Flutter 🥋
 - Firebase 🔥
 - Google Maps 📍
-- WebSocket ⚡
+- WebSockets ⚡
 - BLoC & Provider 🔄
 - In-house BLE SDK 🏷️
 
-[**Download on Google Play**](https://play.google.com/store/apps/details?id=com.pinmicro.dsense&hl=en) | [**Download on App Store**](https://apps.apple.com/us/app/dsense/id1663214822)
-
 ---
 
-## EventPlus - Event Management App (📱 Android & iOS)
+## EventPlus — Event Management App (📱 Android & iOS)
 
-<p align="left">
-  <img width="1000" alt="EventPlus" src="assets/eventplus.webp" />
-</p>
+<p align="left">   <img width="1000" alt="EventPlus" src="assets/eventplus.webp" /> </p>
 
-EventPlus is an all-in-one event management app offering **livestreaming, video calls, and real-time chat**.
+EventPlus is an event management platform offering **livestreaming, video calls, and real-time chat**, bringing event participants together through interactive mobile experiences.
 
 ### Tech Stack:
+
 - Flutter 🥋
+- Android Native
 - Firebase 🔥
 - Google Maps 📍
-- WebSocket ⚡
+- WebSockets ⚡
 - BLoC & Provider 🔄
 - Agora 🎥 (Video & Live Streaming)
 - BLE SDK for Location Services 🏷️
 
-[**Download on Google Play**](https://play.google.com/store/apps/details?id=com.pinmicro.eventplusapp&hl=en) | [**Download on App Store**](https://apps.apple.com/ae/app/eventplus/id1629432479)
-
 ---
 
-## Natures Cart - E-Commerce App (📱 Android & iOS)
+## Natures Cart — E-Commerce App (📱 Android & iOS)
 
-<p align="left">
-  <img width="1000" alt="Natures Cart" src="assets/naturescart.webp" />
-</p>
+<p align="left">   <img width="1000" alt="Natures Cart" src="assets/naturescart.webp" /> </p>
 
-Natures Cart is an e-commerce platform for organic products with secure authentication and payment integration.
+Natures Cart is an e-commerce platform for organic products, featuring user authentication and payment gateway integration.
 
 ### Tech Stack:
+
 - Flutter 🥋
-- Firebase Auth 🔑
+- Firebase Authentication 🔑
 - Firebase Push Notifications 📲
 - GetX & Provider 🔄
 - Payment Gateway Integration 💳
 
-[**Download on Google Play**](https://play.google.com/store/apps/details?id=com.ae.naturescart&hl=en) | [**Download on App Store**](https://apps.apple.com/ae/app/natures-cart/id1549923265)
-
 ---
 
-## Jeepers Edition - E-Commerce App (📱 Android & iOS)
+## Jeepers Edition — E-Commerce App (📱 Android & iOS)
 
-<p align="left">
-  <img width="1000" alt="Jeepers Edition" src="assets/jeepers.webp" />
-</p>
+<p align="left">   <img width="1000" alt="Jeepers Edition" src="assets/jeepers.webp" /> </p>
 
 Jeepers Edition is an e-commerce platform for automobile accessories, featuring authentication and real-time notifications.
 
 ### Tech Stack:
+
 - Flutter 🥋
-- Firebase Auth 🔑
+- Firebase Authentication 🔑
 - Firebase Push Notifications 📲
 - GetX & Provider 🔄
 - Payment Gateway Integration 💳
 
-[**Download on Google Play**](https://play.google.com/store/apps/details?id=ae.jeepers.app&hl=en) | [**Download on App Store**](https://apps.apple.com/ae/app/jeepers-edition/id6502684633)
-
 ---
 
-## Watch Market - Online Watch Buying & Bidding Platform (📱 Android & iOS)
+## WatchMarket — Online Watch Buying & Bidding Platform (📱 Android & iOS)
 
 <p align="left">
-  <img width="1000" alt="Watch Market" src="assets/watchmarket.webp" />
+<img width="1000" alt="WatchMarket" src="assets/watchmarket.webp" />
 </p>
 
-Watch Market is a dedicated platform for buying, selling, and bidding on high-end watches.
+WatchMarket is a dedicated platform for buying, selling, and bidding on watches, with integrated payment functionality.
 
 ### Tech Stack:
+
 - Flutter 🥋
 - Firebase 🔥
 - Riverpod 🚀
-- Hesabe Payment 💳
-
-[**Download on Google Play**](https://play.google.com/store/apps/details?id=com.watchmarket.app&hl=en) | [**Download on App Store**](https://apps.apple.com/ae/app/watch-market-by-time-keeper/id6733242722)
+- Hesabe Payment Integration 💳
 
 ---
 
-### 🚀 Let's Connect!
+## Technical Expertise
 
-I'm always open to discussing new opportunities and collaborations. Feel free to reach out:
-
-📧 **Email:** [zaymsayd@gmail.com](mailto:zaymsayd@gmail.com)  
-🌟 **LinkedIn:** [Sayed LinkedIn](https://www.linkedin.com/in/zaymsayd/)  
-🐙 **GitHub:** [@zaymsayd](https://github.com/zaymsayd)  
+- **Native Mobile:** Android (Kotlin, Java), iOS (Swift)
+- **Cross-platform:** Flutter, Dart, React Native
+- **Frontend:** React.js, JavaScript, TypeScript
+- **State Management:** BLoC, Provider, Riverpod, GetX
+- **Backend & APIs:** REST APIs, WebSockets, Firebase
+- **Mobile Integrations:** BLE, Google Maps, Agora, Payment Gateways
+- **Cloud Services:** AWS, Google Cloud
+- **Engineering:** Mobile Architecture, Application Performance, Debugging, SDK Integration, Technical Ownership
 
 ---
 
-Thank you for visiting my portfolio! ✨
+## 🚀 Let's Connect!
+
+I'm always open to discussing interesting engineering challenges, collaborations, and new opportunities.
+
+📧 **Email:** [zaymsayd@gmail.com](mailto\:zaymsayd@gmail.com)
+
+🌟 **LinkedIn:** [Sayed Zaeem](https://www.linkedin.com/in/zaymsayd/)
+
+🐙 **GitHub:** [@zaymsayd](https://github.com/zaymsayd)
+
+🌐 **Portfolio:** [zaymsayd.github.io](https://zaymsayd.github.io/)
+
+---
+
+*Building better mobile experiences through engineering, curiosity, and continuous learning.* 🚀
